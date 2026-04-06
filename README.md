@@ -3,4 +3,4 @@ Octomath is a playful little brain-training app designed to make maths feel quic
 
 Instead of feeling like homework, Octomath turns daily practice into something more like a game. You answer questions, build momentum, earn progress, and watch yourself get faster and more confident over time. It is a simple, cheerful way to make maths part of your everyday routine.
 
-
+try it out here -> https://www.octomath.app/
